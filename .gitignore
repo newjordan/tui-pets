@@ -1,9 +1,1 @@
-__pycache__/
-*.py[cod]
-.venv/
-dist/
-build/
-*.egg-info/
-bin/
-/codex-pets
-/tui-pets
+/target/
